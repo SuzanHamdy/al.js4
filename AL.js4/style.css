@@ -1,0 +1,48 @@
+
+
+header{
+    background-color: brown;
+    color: white;
+}
+header a{
+    color: white;
+}
+.welcome{
+    background-color: rgba(0, 0, 0, 0.9);
+    color: white;
+     margin: 0;
+    outline-offset: 0;
+}
+  .welcome .btn{
+    border: 2px solid green;
+    color:green;
+    background-color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-bottom: 2px;
+  }
+
+.who-we-are{
+    margin: 0;
+    outline-offset: 0;
+       background-image: url('./images/contact-details-map.png');
+    background-size: cover;
+    background-color: rgb(74, 3, 3);
+     color: white;
+}
+.our-baking   ,footer{
+    margin: 0;
+    outline-offset: 0;
+    background-image: url('./images/contact-details-map.png');
+    background-size: cover;
+    background-color: rgb(156, 61, 61);
+    color: white;
+}
+
+
+
+
+
+
+
+
